@@ -36,7 +36,7 @@ It is assumed that the validator function is asynchronous. If your certain valid
 
 ### Example of redirections
 
-Let's take the simple example app with three screens - Home, Settings and Login. Here are destinations and the navigation scheme:
+Let's take a simple example app with three screens - Home, Settings and Login. Here are destinations and the navigation scheme:
 
 ```dart
 class Destinations {
