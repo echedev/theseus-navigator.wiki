@@ -115,5 +115,6 @@ On the button click the login state is changed and we navigate back, so the Sett
 
 Now if the user navigates to Settings screen and he/she is not logged in, the Login screen will be displayed automatically. Once user logged in, the originally requested Settings screen will appear.
 
-https://user-images.githubusercontent.com/11990453/204138913-f6ab4f2e-0e50-4d80-9fbf-bde866969c48.mp4
+[Redirection example video](https://user-images.githubusercontent.com/11990453/204138913-f6ab4f2e-0e50-4d80-9fbf-bde866969c48.mp4)
 
+Check full source code of this example here: [Redirection example code](https://github.com/echedev/theseus-navigator/blob/896c1b1ffd78895b384242fb7994d20a85e386a5/example/lib/redirection_01.dart)
